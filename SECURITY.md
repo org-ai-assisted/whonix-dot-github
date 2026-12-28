@@ -4,7 +4,7 @@
 
 DO NOT open a public GitHub issue. Report privately:
 
-- Email: adrelanos@whonix.org
+- OpenPGP-encrypted email: adrelanos@whonix.org (key: https://www.whonix.org/wiki/Contact)
 - https://www.whonix.org/wiki/Reporting_Bugs#Security_Vulnerabilities
 
 ## Disclosure Process
