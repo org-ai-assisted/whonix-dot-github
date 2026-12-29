@@ -2,11 +2,11 @@
 
 ## Reporting a Vulnerability
 
-DO NOT open a public GitHub issue. Report privately:
+DO NOT open a public GitHub issue.
 
-- OpenPGP-encrypted email: adrelanos@whonix.org (key: https://www.whonix.org/wiki/Main/Project_Signing_Key)
-- https://www.whonix.org/wiki/Reporting_Bugs#Security_Vulnerabilities
+- Send an email with all details to adrelanos@whonix.org.
+- Please encrypt it with OpenPGP (strongly recommended, not required). Key: https://www.whonix.org/wiki/Main/Project_Signing_Key
 
-## Disclosure Process
+Scope, what to include, and how reports are handled:
 
-https://www.kicksecure.com/wiki/Vulnerability_Disclosure_Policy
+https://www.whonix.org/wiki/Vulnerability_Reporting_and_Handling_Process
